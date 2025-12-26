@@ -1,0 +1,10 @@
+torch
+transformers
+peft
+python-dotenv
+streamlit
+pytz
+accelerate
+sentencepiece
+scipy
+numpy
